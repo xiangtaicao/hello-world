@@ -1,0 +1,1 @@
+Hello, my name is xiyu. I am a university student who is learning Linux and Git. I enjoy exploring computers and new technology, and this repository is part of my GitHub practice.
